@@ -83,6 +83,7 @@
       <label><input type="checkbox" id="kurallar" checked> Çalım kuralları (B, C)</label>
       <label><input type="checkbox" id="miras"> Miras-ı Saz demo perdelerini göster</label>
       <span style="flex:1"></span>
+      <button id="cevir" class="ikincil" title="Üst (bam) tel ile alt telin ekrandaki yerini değiştirir">⇅ Telleri çevir</button>
       <button id="cal">▶ Seyri çal</button>
       <button id="dur" class="ikincil" disabled>■ Dur</button>
     </div>
@@ -266,9 +267,12 @@ const el = (ad, ozn = {}, ust) => {
 };
 const ES = 120, BOY = 1600;                          // eşik x, sanal tel boyu
 const perdeX = (komaAciktan) => ES + BOY * (1 - 2 ** (-komaAciktan / OKTAV));
-const TEL_Y = { ust: 70, orta: 125, alt: 180 };
+let telTers = false;                                 // false: bam (üst tel) yukarıda
+const telY = () => (telTers ? { ust: 180, orta: 125, alt: 70 } : { ust: 70, orta: 125, alt: 180 });
 
 function sapCiz() {
+  const TEL_Y = telY();
+  const yon = telTers ? 1 : -1;                       // B/C yayı bam telin dışına doğru
   const svg = $('#sap');
   svg.innerHTML = '';
   // Perde konumları: alt telin ölçülen perde listesinden (yazılı koma − açık tel).
@@ -281,7 +285,7 @@ function sapCiz() {
   for (const b of bag.slice(1)) {
     const x = perdeX(b.koma);
     el('line', { x1: x, y1: 40, x2: x, y2: 210, stroke: '#d8c7a6', 'stroke-width': 2.2 }, svg);
-    const t = el('text', { x, y: 230, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--soluk)' }, svg);
+    const t = el('text', { x, y: telTers ? 28 : 230, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--soluk)' }, svg);
     t.textContent = b.no;
   }
   if ($('#miras').checked) {
@@ -318,8 +322,8 @@ function sapCiz() {
       const [tel, perde] = anahtar.split(':');
       const x1 = (perdeX(bag[+perde].koma) + perdeX(bag[+perde - 1].koma)) / 2;
       const x2 = (perdeX(bag[h.perde].koma) + perdeX(bag[h.perde - 1].koma)) / 2;
-      el('path', { d: `M${x1} ${TEL_Y[tel] - 16} Q ${(x1 + x2) / 2} ${TEL_Y.ust - 40} ${x2} ${TEL_Y.ust - 16}`, fill: 'none', stroke: 'var(--ikame)', 'stroke-width': 1.5, 'stroke-dasharray': '3 3' }, svg);
-      const t = el('text', { x: (x1 + x2) / 2, y: TEL_Y.ust - 32, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--ikame)' }, svg);
+      el('path', { d: `M${x1} ${TEL_Y[tel] + 16 * yon} Q ${(x1 + x2) / 2} ${TEL_Y.ust + 40 * yon} ${x2} ${TEL_Y.ust + 16 * yon}`, fill: 'none', stroke: 'var(--ikame)', 'stroke-width': 1.5, 'stroke-dasharray': '3 3' }, svg);
+      const t = el('text', { x: (x1 + x2) / 2, y: TEL_Y.ust + (telTers ? 40 : -32), 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--ikame)' }, svg);
       t.textContent = h.kural;
     }
   }
@@ -442,6 +446,11 @@ async function basla() {
   }));
   $('#cal').addEventListener('click', () => { if (!makam) { $('#bilgi').textContent = 'Önce bir makam seçin.'; return; } seyirBitir(); seyirCal(); });
   $('#dur').addEventListener('click', seyirBitir);
+  $('#cevir').addEventListener('click', () => {
+    telTers = !telTers;
+    $('#cevir').setAttribute('aria-pressed', telTers);
+    sapCiz();
+  });
   perdeTablosu();
   pesDugmeleri();
   yenile();
