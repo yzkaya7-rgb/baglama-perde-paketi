@@ -11,8 +11,7 @@ bağlamaya ait birikimini bir araya getiriyor. İçinde şunlar var:
 - **Perde kayıtları:** La ve Do karar için gerçek kayıtlar.
 - **Panel:** Bunların hepsini dinleyip görebileceğiniz bir sayfa.
 
-Projeyi ticari bir hedefle başlatmıştım. Miras-ı Saz'ın aynı yolda çok daha ileri gittiğini
-görünce kendi çalışmama devam etmek yerine elimdekini size vermeyi seçtim.
+Miras-ı Saz'ı görünce kendi çalışmamı burada bırakmaya ve elimdekini size sunmaya karar verdim.
 
 **Panel:** <https://yzkaya7-rgb.github.io/baglama-perde-paketi/>
 
@@ -93,6 +92,7 @@ yerleştirmiş, ölçüm ise THM'nin ♭2 / ♯3 yerlerini gösteriyor. Ayrınt�
 Üç ses aynı, ama adlandırma farklı. Bu pakette üst tel bamdır (La). Ezgi orta telin boşundaki Sol'den başlar, alt tele (Re) geçer.
 
 ### 2.3 Sapta perde sayısı
+Kısa sap bağlamada sapta **19**, uzun sapta **23** perde bulunur (demo sayfası sapı 23 perdeyle çiziyor).
 Sazımda ölçülen ezgi aralığı alt telde 19. perdeye (Mi6) kadardır. Sekizlinin üstünde 18. perde
 57 komada, 19. perde 62 komadadır (ölçüm).
 
