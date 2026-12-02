@@ -5,7 +5,7 @@
   "kararFrekansiYazim": 220,
   "olculenKararHz": 220.12,
   "yaziliKoma": "portedeki yazılı yerin La4'ten (karar) koma uzaklığı. Kayıtlar duyulan tizlikte olduğu için yazılı ve duyulan oktav ayrışabilir.",
-  "duzen": "Bozuk düzen, karar La: en üst tel (bam) La · orta tel Sol · en alt tel Re",
+  "duzen": "Bağlama düzeni (kısa sap düzeni), karar La: en alt tel Re · orta tel Sol · en üst tel (bam) La. Bozuk düzen (kara düzen: Re · Sol · Re) henüz hazırlanmadı.",
   "esses": "Orta telin 10. perdesi, en alt telin boş teliyle aynı notadır (bir oktav tiz); çalımda o ses en alt telin boş teliyle verilir. Bu yüzden orta telde 0–9 kullanılır.",
   "kayitliKararlar": [
     "Do",

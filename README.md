@@ -84,12 +84,18 @@ yerleştirmiş, ölçüm ise THM'nin ♭2 / ♯3 yerlerini gösteriyor. Ayrınt�
 
 ### 2.2 Tel adları ve düzen
 
-| | Alt tel | Orta tel | Üst tel |
+| Düzen | Alt tel | Orta tel | Üst tel |
 |---|---|---|---|
-| Demo (bozuk düzen) | La | Re | Sol |
-| Bu paket (bozuk düzen, karar La) | **Re** (ezgi) | **Sol** | **La** (bam, dem) |
+| Demo — bozuk düzen | La | Re | Sol |
+| Demo — bağlama düzeni | La | Re | Mi |
+| **Bu paket — bağlama düzeni (kısa sap düzeni), karar La** | **Re** (ezgi) | **Sol** | **La** (bam, dem) |
+| Bozuk düzen (kara düzen) | Re | Sol | Re |
 
-Üç ses aynı, ama adlandırma farklı. Bu pakette üst tel bamdır (La). Ezgi orta telin boşundaki Sol'den başlar, alt tele (Re) geçer.
+Bu paketteki sistem **bağlama düzenidir** (kısa sap düzeni). Üst tel bamdır (La). Ezgi orta telin
+boşundaki Sol'den başlar, alt tele (Re) geçer.
+
+**Bozuk düzen (kara düzen)**, bağlama düzeninde üst teldeki La'nın Re'ye akort edilmesiyle oluşur: Re · Sol · Re.
+Bu düzen için perde haritası ve kayıtlar henüz hazırlanmadı; sıradaki planlarım arasındaydı.
 
 ### 2.3 Sapta perde sayısı
 Kısa sap bağlamada sapta **19**, uzun sapta **23** perde bulunur (demo sayfası sapı 23 perdeyle çiziyor).

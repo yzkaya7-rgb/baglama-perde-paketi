@@ -125,7 +125,7 @@ yaz(PAKET / "veri" / "ses-haritasi.json", {
     "kararFrekansiYazim": harita.get("kararFrekansi"),
     "olculenKararHz": harita.get("olculenKarar"),
     "yaziliKoma": "portedeki yazılı yerin La4'ten (karar) koma uzaklığı. Kayıtlar duyulan tizlikte olduğu için yazılı ve duyulan oktav ayrışabilir.",
-    "duzen": "Bozuk düzen, karar La: en üst tel (bam) La · orta tel Sol · en alt tel Re",
+    "duzen": "Bağlama düzeni (kısa sap düzeni), karar La: en alt tel Re · orta tel Sol · en üst tel (bam) La. Bozuk düzen (kara düzen: Re · Sol · Re) henüz hazırlanmadı.",
     "esses": harita.get("kural"),
     "kayitliKararlar": harita.get("kayitliKararlar"),
     "teller": teller,
@@ -164,14 +164,11 @@ for p in alt["perdeler"]:
     if p["perde"] > 6:
         break
     pes_ikame.append({
-        "yaziliNota": p["notaAdi"] + ("" if p["ariza"] == "natürel" else "") ,
-        "yaziliKoma": p["yaziliKoma"] - 53,
+        "yaziliNota": p["nota"],               # arızalı ad (Fa♯3 gibi)
+        "yaziliKoma": p["yaziliKoma"] - 53,    # portede bir sekizli pes yazılı yer
         "hedef": {"tel": "En alt tel", "perde": p["perde"], "yaziliKoma": p["yaziliKoma"]},
         "not": "bir sekizli tizden çalınır",
     })
-# notaAdi yalnız harf; arızalı adı ses haritasının 'nota' alanı taşır
-for e, p in zip(pes_ikame, alt["perdeler"]):
-    e["yaziliNota"] = p["nota"]
 
 do_hedef = harita_konum("En üst tel", 4)
 dod_hedef = harita_konum("En üst tel", 6)
