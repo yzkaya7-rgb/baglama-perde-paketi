@@ -1,0 +1,133 @@
+{
+  "aciklama": "Bir notayı kısa sap bağlamada HANGİ KONUMDAN çalacağımız. Kurallar Yusuf Ziya Kaya'nın icrasından ve deneme-yanılmayla bulunmuştur. Müzik değeri üretmez; yalnız konum seçer.",
+  "ezgiTelleri": [
+    "Orta tel (0–9. perde)",
+    "En alt tel (0–19. perde)"
+  ],
+  "bamTeli": "En üst tel ezgi çalımında dem verir; ezgi için yalnız aşağıdaki istisnalarda kullanılır.",
+  "dizi": "Makam dizisi orta telin boşundan (Sol) başlar, orta telde 9. perdeye kadar çıkar, sonra en alt tele geçer. Orta telin 10. perdesi en alt telin boşuyla aynı notadır; bu yüzden orta telde 0–9 kullanılır.",
+  "kurallar": [
+    {
+      "id": "A",
+      "ad": "Sol'ün altındaki pes notalar",
+      "kural": "Portede Sol4'ün (orta telin boşu) altında kalan notalar en alt telde aynı adlı perdeden, bir sekizli tizden çalınır. El, en alt telin 7. perdesindeki Sol'den boş Re'ye doğru iner.",
+      "gerekce": "Pratik bir icra yaklaşımıdır: bu kural olmadan portede Sol'ün altına inen türküler kısa sap bağlamada seslendirilemez. Ezginin çizgisi korunur, yalnız bu sesler bir sekizli tiz duyulur.",
+      "ikameler": [
+        {
+          "yaziliNota": "Re",
+          "yaziliKoma": -31,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 0,
+            "yaziliKoma": 22
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Mi♭",
+          "yaziliKoma": -27,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 1,
+            "yaziliKoma": 26
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Mi♭2",
+          "yaziliKoma": -24,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 2,
+            "yaziliKoma": 29
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Mi",
+          "yaziliKoma": -22,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 3,
+            "yaziliKoma": 31
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Fa",
+          "yaziliKoma": -18,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 4,
+            "yaziliKoma": 35
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Fa♯3",
+          "yaziliKoma": -15,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 5,
+            "yaziliKoma": 38
+          },
+          "not": "bir sekizli tizden çalınır"
+        },
+        {
+          "yaziliNota": "Fa♯",
+          "yaziliKoma": -13,
+          "hedef": {
+            "tel": "En alt tel",
+            "perde": 6,
+            "yaziliKoma": 40
+          },
+          "not": "bir sekizli tizden çalınır"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "ad": "Do — orta tel 7. perde yerine bam",
+      "kural": "Orta telin 7. perdesindeki Do, en üst (La) telin 4. perdesinden çalınır (bir sekizli pes).",
+      "kaynak": {
+        "tel": "Orta tel",
+        "perde": 7
+      },
+      "hedef": {
+        "tel": "En üst tel",
+        "perde": 4,
+        "hzOlculen": 130.2
+      },
+      "gerekce": "Çalımda kulağa daha hoş gelir; kısa sap icracıları bu konumu yeğler."
+    },
+    {
+      "id": "C",
+      "ad": "Do♯ — orta tel 8. perde yerine bam",
+      "kural": "Orta telin 8. perdesindeki Do♯, en üst (La) telin 6. perdesinden çalınır (bir sekizli pes).",
+      "kaynak": {
+        "tel": "Orta tel",
+        "perde": 8
+      },
+      "hedef": {
+        "tel": "En üst tel",
+        "perde": 6,
+        "hzOlculen": 139.01
+      },
+      "gerekce": "Çalımda kulağa daha hoş gelir; kısa sap icracıları bu konumu yeğler."
+    },
+    {
+      "id": "D",
+      "ad": "Do♯3 icrada Do♯ perdesinden",
+      "kural": "Kuramdaki Do♯3 (karardan 16 koma) ezgi tellerinde yoktur; icrada normal Do♯ perdesi basılır. Notadaki ad Do♯3 kalır, duyulan ses Do♯'tir.",
+      "gerekce": "Akort cihazı ölçümü: orta 8 ve alt 15 = C♯ 0 sent. Bir üstteki perde doğal duyulmaz."
+    }
+  ],
+  "rakamliIsaretler": {
+    "♭2 / ♯3": "2 koma pes / 3 koma tiz; bağlamada kendi perdeleri vardır (♭2'yi ♭1'e ya da ♭4'e yuvarlamayın)",
+    "♭4, ♭5, düz ♭": "bağlamada normal bemol perdesine düşer (≈ yarım ses)",
+    "♯4, ♯5, düz ♯": "normal diyez perdesine düşer",
+    "oturtma": "düz ♭/♯ ile hesaplanan yer bir perdenin en çok 1 koma yanındaysa o perdeye oturur (ör. Sol♯ 49 → 48)"
+  },
+  "kaynak": "Makamist / usul-prototip: src/motor/calimDizilisi.ts, baglama-ses-haritasi (konumIkameleri), perdeler.yaml (icra_eslemesi); A ve C kuralları 2026-12-03'te eklendi",
+  "tarih": "2026-12-03"
+}

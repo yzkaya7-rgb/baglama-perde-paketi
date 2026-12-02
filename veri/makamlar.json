@@ -1,0 +1,1264 @@
+{
+  "aciklama": "THM'de yaygın 25 makam; diziler bağlamanın 17 perdesine oturtulmuştur (koma, karardan).",
+  "alanlar": {
+    "dizi": "karardan koma (53'lük); karar değişse de aynı kalır",
+    "inisFarki": "inişte değişen derece {çıkıştaki: inişteki}",
+    "guclu / yeden": "karardan koma",
+    "donanim": "notada donanım yoksa uygulanacak işaretler (derece = karardan koma)",
+    "ornekKarar / ornekPerdeler": "THM notalarında en sık görülen yazım kararıyla perde adları",
+    "bati": "en yakın mod ve eşlik önerisi — TAHMİN, çalarak doğrulanmalı",
+    "guven": "kaynakta-var | tahmin | olculen | dogrulandi",
+    "taslak": "true ise dizi tamamlanmadı, kullanılmamalı"
+  },
+  "dayanak": "Yakup Fikret Kutluğ, Türk Musikisinde Makamlar (2000) THM özeti; TRT nota taramaları; AEU tariflerinin bağlama perdelerine oturtulması",
+  "makamlar": [
+    {
+      "id": "huseyni",
+      "ad": "Hüseyni",
+      "aile": "huseyni",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa♯3",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": {
+        "38": 35
+      },
+      "guclu": 31,
+      "yeden": 44,
+      "seyir": "inici-cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Yahyalı Kerem",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "dorian",
+        "fark": "2. ve 6. derece ~45 cent pes; inişte aeolian",
+        "akorlar": [
+          "Am",
+          "Am7",
+          "C",
+          "Gsus4",
+          "Gsus2",
+          "Dsus2",
+          "Dsus4"
+        ],
+        "akorlar_inis": [
+          "Dm",
+          "F"
+        ],
+        "kacin": [
+          "G",
+          "Em",
+          "D"
+        ]
+      },
+      "kaynak": "Donanım: TRT 2973 ve 3637 taramaları (2026-11-11 gözle). Dizi: AEU tarifi. 2. derece 155 cent, 6. derece ~845 cent: Mendilim/O. Hakalmaz ölçümü.",
+      "not": "6. derece tabloda +3 koma (860 sent), aynı kaydın ölçümü +2,3 koma (845). Fark Ritim & Makam'a soruldu (geri-bildirim.md, 2026-11-11); tablo değeri çalıyor.",
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 7,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 38,
+          "isaret": "#3",
+          "isaretKoma": 3
+        }
+      ]
+    },
+    {
+      "id": "ussak",
+      "ad": "Uşşak",
+      "aile": "ussak",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": 44,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": {
+        "mod": "aeolian–frigyen arası",
+        "fark": "2. derece ikisinin ortasında",
+        "akorlar": [
+          "Am",
+          "Dm",
+          "F",
+          "C",
+          "Gsus4",
+          "Gsus2"
+        ],
+        "kacin": [
+          "G",
+          "Em",
+          "B♭"
+        ]
+      },
+      "kaynak": "AEU tarifi; bağlamada Si♭2 kullanımı: AEU–bağlama karşılaştırma makalesi (DergiPark 1431859).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 7,
+          "isaret": "b2",
+          "isaretKoma": -2
+        }
+      ]
+    },
+    {
+      "id": "kurdi",
+      "ad": "Kürdi",
+      "aile": "kurdi",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        4,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": 44,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Bozlak",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "frigyen",
+        "fark": "yok",
+        "akorlar": [
+          "Am",
+          "B♭",
+          "C",
+          "Dm",
+          "F",
+          "Gm"
+        ],
+        "kacin": []
+      },
+      "kaynak": "AEU tarifi; bağlamada AEU ile örtüşüyor (DergiPark 1431859). THM'de güçlü tartışmalı: Yılmaz 2021.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 4,
+          "isaret": "b",
+          "isaretKoma": -5
+        }
+      ]
+    },
+    {
+      "id": "buselik",
+      "ad": "Buselik",
+      "aile": "buselik",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        9,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": 48,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": {
+        "mod": "aeolian / armonik minör",
+        "fark": "yeden Sol♯",
+        "akorlar": [
+          "Am",
+          "Dm",
+          "E",
+          "E7",
+          "F",
+          "G",
+          "C"
+        ],
+        "kacin": []
+      },
+      "kaynak": "AEU tarifi; bağlamada AEU ile örtüşüyor (DergiPark 1431859).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "hicaz",
+      "ad": "Hicaz",
+      "aile": "hicaz",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭",
+        "Do♯",
+        "Re",
+        "Mi",
+        "Fa♯3",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        4,
+        18,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": {
+        "38": 35
+      },
+      "guclu": 22,
+      "yeden": 44,
+      "seyir": "inici-cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Garip",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "frigyen dominant",
+        "fark": "6. derece Fa♯3 olunca çeyrek ses fark",
+        "akorlar": [
+          "A",
+          "A7",
+          "Gm",
+          "C♯dim",
+          "D5",
+          "Dsus4"
+        ],
+        "kacin": [
+          "D"
+        ]
+      },
+      "kaynak": "AEU tarifi. Bağlamada Si♭ ve Do♯ AEU'dan 1'er koma farklı (DergiPark 1431859).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 4,
+          "isaret": "b",
+          "isaretKoma": -5
+        },
+        {
+          "derece": 18,
+          "isaret": "#",
+          "isaretKoma": 5
+        }
+      ]
+    },
+    {
+      "id": "hicaz-humayun",
+      "ad": "Hicaz (Hümayun)",
+      "aile": "hicaz",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭",
+        "Do♯",
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        4,
+        18,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": 44,
+      "seyir": "inici",
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": {
+        "mod": "frigyen dominant",
+        "fark": "yok",
+        "akorlar": [
+          "A",
+          "A7",
+          "B♭",
+          "Gm",
+          "Dm",
+          "C♯dim"
+        ],
+        "kacin": []
+      },
+      "kaynak": "AEU tarifi.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 4,
+          "isaret": "b",
+          "isaretKoma": -5
+        },
+        {
+          "derece": 18,
+          "isaret": "#",
+          "isaretKoma": 5
+        }
+      ]
+    },
+    {
+      "id": "karcigar",
+      "ad": "Karcığar",
+      "aile": "karcigar",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi♭",
+        "Fa♯",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        26,
+        40,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": 44,
+      "seyir": "inici-cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Düz Kerem",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "Sol armonik minörün 2. modu (lokriyen ♮6)",
+        "fark": "2. derece çeyrek ses tiz",
+        "akorlar": [
+          "Cm",
+          "D",
+          "D7",
+          "Adim",
+          "Am7♭5",
+          "Gsus4"
+        ],
+        "kacin": [
+          "Am",
+          "Gm",
+          "E♭"
+        ],
+        "not": "Tampere eşlik sınırlı; dem ve dörtlü-beşli önerilir."
+      },
+      "kaynak": "AEU tarifi (Uşşak dörtlüsü + neva'da Hicaz beşlisi).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 7,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 26,
+          "isaret": "b",
+          "isaretKoma": -5
+        },
+        {
+          "derece": 40,
+          "isaret": "#",
+          "isaretKoma": 5
+        }
+      ]
+    },
+    {
+      "id": "rast",
+      "ad": "Rast",
+      "aile": "rast",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Sol",
+      "ornekPerdeler": [
+        "Sol",
+        "La",
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa♯3"
+      ],
+      "dizi": [
+        0,
+        9,
+        16,
+        22,
+        31,
+        40,
+        47
+      ],
+      "diziKaynagi": null,
+      "inisFarki": {
+        "47": 44
+      },
+      "guclu": 31,
+      "yeden": 47,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": {
+        "mod": "iyonyen–miksolidyen arası",
+        "fark": "3. ve 7. derece çeyrek ses pes",
+        "akorlar": [
+          "Gsus2",
+          "Gsus4",
+          "G5",
+          "C",
+          "Am",
+          "Dsus4",
+          "Dsus2"
+        ],
+        "akorlar_inis": [
+          "F",
+          "Dm"
+        ],
+        "kacin": [
+          "G",
+          "Em",
+          "D",
+          "Bm"
+        ]
+      },
+      "kaynak": "AEU tarifi; bağlamada Si♭2 ve Fa♯3 (DergiPark 1431859).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 16,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 47,
+          "isaret": "#3",
+          "isaretKoma": 3
+        }
+      ]
+    },
+    {
+      "id": "segah",
+      "ad": "Segâh",
+      "aile": "segah",
+      "guven": "tahmin",
+      "ornekKarar": "Si♭2",
+      "ornekPerdeler": [
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa♯3",
+        "Sol",
+        "La"
+      ],
+      "dizi": [
+        0,
+        6,
+        15,
+        24,
+        31,
+        37,
+        46
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 15,
+      "yeden": null,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Muhalif (Tatyan, Azeri)",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": {
+        "mod": "karşılığı yok",
+        "fark": "karar komalı",
+        "akorlar": [
+          "G5",
+          "Gsus4",
+          "C",
+          "Am",
+          "D5"
+        ],
+        "kacin": [
+          "karar üzerine kurulan akorlar"
+        ],
+        "not": "Sol ekseninde eşlik; ezgi Si♭2'de kalır."
+      },
+      "kaynak": "Dizi: AEU tarifinin bağlama perdelerine oturtulmuşu (tahmin). Kutluğ s. 408–410: çıkıcı, güçlü Neva; s. 529: halk dizilerinde Dik Hisar yerine Mi natürel. Karar Si♭2 geçerli bir yazım kararıdır (K-29).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 0,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 31,
+          "isaret": "#3",
+          "isaretKoma": 3
+        }
+      ]
+    },
+    {
+      "id": "saba",
+      "ad": "Saba",
+      "aile": "saba",
+      "guven": "kaynakta-var",
+      "ornekKarar": "La",
+      "ornekPerdeler": [
+        "La",
+        "Si♭2",
+        "Do",
+        "Re♭",
+        "Mi",
+        "Fa",
+        "Sol"
+      ],
+      "dizi": [
+        0,
+        7,
+        13,
+        18,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 13,
+      "yeden": null,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Kalenderi",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "karşılığı yok",
+        "fark": "4. derece pes, 2. derece komalı",
+        "akorlar": [
+          "Am",
+          "C",
+          "F",
+          "D♭aug"
+        ],
+        "kacin": [
+          "Dm",
+          "G",
+          "B♭"
+        ]
+      },
+      "kaynak": "AEU tarifi. Re♭ yazımı Re'den 4 koma pes (koma 18): 'b' işareti −5 ama perdeye oturtma kuralıyla perde 18'e oturuyor (K-29, perdeler.yaml). Kutluğ s. 333–338, 527: güçlü Çargâh; Re♭ oynak perde (sabit koma aranmaz).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 7,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 18,
+          "isaret": "b",
+          "isaretKoma": -5
+        }
+      ]
+    },
+    {
+      "id": "cargah",
+      "ad": "Çargâh",
+      "aile": "cargah",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Do",
+      "ornekPerdeler": [
+        "Do",
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol",
+        "La",
+        "Si"
+      ],
+      "dizi": [
+        0,
+        9,
+        18,
+        22,
+        31,
+        40,
+        49
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": 49,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Arızasız Müstezat",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": {
+        "mod": "iyonyen",
+        "fark": "yok",
+        "akorlar": [
+          "C",
+          "F",
+          "G",
+          "G7",
+          "Am",
+          "Dm",
+          "Em"
+        ],
+        "kacin": []
+      },
+      "kaynak": "Bağlamada AEU ile örtüşüyor (DergiPark 1431859). UYARI: majör görünen türküde Rast ihtimaline bak (Aykurt 2025, Hekimoğlu örneği). Kutluğ s. 526: Çargâh'ta Müstezat (karar Do, arızasız).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "muhayyer",
+      "ad": "Muhayyer",
+      "aile": "huseyni",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "huseyni",
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": null,
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "gerdaniye",
+      "ad": "Gerdaniye",
+      "aile": "huseyni",
+      "guven": "tahmin",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "huseyni",
+      "inisFarki": null,
+      "guclu": 44,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": "Kutluğ s. 351–353: inici; Gerdaniye'den Rast çeşnisiyle başlar, Uşşak'la karar verir; s. 533: THM'de çok kullanılır. Güçlü kitapta açık değil.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "neva",
+      "ad": "Neva",
+      "aile": "huseyni",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "huseyni",
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": null,
+      "seyir": "cikici",
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": null,
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "tahir",
+      "ad": "Tahir",
+      "aile": "huseyni",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "huseyni",
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": null,
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "bayati",
+      "ad": "Bayati",
+      "aile": "ussak",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": "ussak",
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": null,
+      "seyir": "inici-cikici",
+      "baslangic": "orta",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": null,
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "uzzal",
+      "ad": "Uzzâl",
+      "aile": "hicaz",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        4,
+        18,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "hicaz",
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": null,
+      "seyir": "inici-cikici",
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Garip",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": null,
+      "kaynak": "Kutluğ s. 182: güçlü Hüseyni, inici-çıkıcı, yedensiz karar, donanım Hicaz gibi; s. 527: THM'de örneği bol.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "gulizar",
+      "ad": "Gülizar",
+      "aile": "huseyni",
+      "guven": "kaynakta-var",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        7,
+        13,
+        22,
+        31,
+        38,
+        44
+      ],
+      "diziKaynagi": "huseyni",
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": "Kutluğ s. 346–347: inici, güçlü Hüseyni, donanım Hüseyni gibi; s. 533: türkülerde var, ayak adı yok.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "mahur",
+      "ad": "Mahur",
+      "aile": "cargah",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Sol",
+      "ornekPerdeler": [
+        "Sol",
+        "La",
+        "Si",
+        "Do",
+        "Re",
+        "Mi",
+        "Fa♯"
+      ],
+      "dizi": [
+        0,
+        9,
+        18,
+        22,
+        31,
+        40,
+        49
+      ],
+      "diziKaynagi": "cargah",
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [
+        {
+          "ad": "Müstezat / Beşiri (İnici Müstezat)",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": null,
+      "kaynak": "Kutluğ s. 438–442: Çargâh'ın Rast perdesindeki şeddi, inici, tiz duraktan başlar, güçlü Neva; s. 525: ayak karşılığı.",
+      "not": "Halk yazımında 3. ve 7. derece komalı (Si♭2, Fa♯3) gösterilmişse makam Rast'tır, Mahur değil (Kutluğ s. 525; Aykurt 2025).",
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "acem-asiran",
+      "ad": "Acem Aşiran",
+      "aile": "cargah",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Fa",
+      "ornekPerdeler": [
+        "Fa",
+        "Sol",
+        "La",
+        "Si♭",
+        "Do",
+        "Re",
+        "Mi"
+      ],
+      "dizi": [
+        0,
+        9,
+        18,
+        22,
+        31,
+        40,
+        49
+      ],
+      "diziKaynagi": "cargah",
+      "inisFarki": null,
+      "guclu": null,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [
+        {
+          "ad": "Müstezat (ikinci tür)",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": null,
+      "kaynak": "Kutluğ s. 435–437: Çargâh'ın Acem Aşiran (Fa) perdesindeki şeddi, inici, donanım Si♭; s. 525: THM'de çok az eser.",
+      "not": "Güçlü kitapta açık değil; alan boş bırakıldı.",
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "muhayyer-kurdi",
+      "ad": "Muhayyer Kürdi",
+      "aile": "kurdi",
+      "guven": "tahmin",
+      "ornekKarar": null,
+      "ornekPerdeler": [],
+      "dizi": [
+        0,
+        4,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": "kurdi",
+      "inisFarki": null,
+      "guclu": 22,
+      "yeden": null,
+      "seyir": "inici",
+      "baslangic": "tiz",
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": "Kutluğ s. 534 yalnız örnek türkü verir (Sendeki kaşlar…). Seyir ve güçlü genel tariften; doğrulanacak.",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "huzzam",
+      "ad": "Hüzzam",
+      "aile": "segah",
+      "guven": "tahmin",
+      "ornekKarar": "Si♭2",
+      "ornekPerdeler": [
+        "Si♭2",
+        "Do",
+        "Re",
+        "Mi♭",
+        "Fa♯",
+        "Sol",
+        "La"
+      ],
+      "dizi": [
+        0,
+        6,
+        15,
+        19,
+        33,
+        37,
+        46
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 15,
+      "yeden": null,
+      "seyir": null,
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Tatyan",
+          "guven": "kaynakta-var"
+        }
+      ],
+      "bati": null,
+      "kaynak": "Kutluğ s. 196–202: güçlü Neva; s. 530: Segâh'tan farkı Mi♭. Dizi komaları tahmin.",
+      "not": "AÇIK SORU: 5. derece Fa♯ (40) mi Fa♯3 (38) mi? AEU değeri 39, ikisinin ortası. Yusuf ilk Hüzzam türküsünde dinleyecek (geri-bildirim.md).",
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": [
+        {
+          "derece": 0,
+          "isaret": "b2",
+          "isaretKoma": -2
+        },
+        {
+          "derece": 19,
+          "isaret": "b",
+          "isaretKoma": -5
+        },
+        {
+          "derece": 33,
+          "isaret": "#",
+          "isaretKoma": 5
+        }
+      ]
+    },
+    {
+      "id": "nikriz",
+      "ad": "Nikriz",
+      "aile": "nikriz",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Sol",
+      "ornekPerdeler": [
+        "Sol",
+        "La",
+        "Si♭",
+        "Do♯",
+        "Re",
+        "Mi",
+        "Fa♯3"
+      ],
+      "dizi": [
+        0,
+        9,
+        13,
+        27,
+        31,
+        40,
+        47
+      ],
+      "diziKaynagi": null,
+      "inisFarki": {
+        "47": 44
+      },
+      "guclu": 31,
+      "yeden": null,
+      "seyir": null,
+      "baslangic": null,
+      "ayakAdlari": [
+        {
+          "ad": "Yanık Kerem",
+          "guven": "tahmin"
+        }
+      ],
+      "bati": {
+        "mod": "dorian ♯4",
+        "fark": "7. derece Fa♯3 olunca çeyrek ses fark",
+        "akorlar": [
+          "Gm",
+          "A",
+          "A7",
+          "C♯dim",
+          "D5",
+          "Dsus4"
+        ],
+        "kacin": [
+          "D",
+          "Em"
+        ]
+      },
+      "kaynak": "AEU tarifi (Nikriz beşlisi + Rast dörtlüsü).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    },
+    {
+      "id": "misket",
+      "ad": "Misket (Eviç / Ferahnâk)",
+      "aile": "segah",
+      "guven": "tahmin",
+      "ornekKarar": "Fa♯3",
+      "ornekPerdeler": [],
+      "dizi": [],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": null,
+      "yeden": null,
+      "seyir": null,
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": null,
+      "kaynak": "Adlandırma tartışmalı: Eviç mi Ferahnâk mı.",
+      "not": "TASLAK KALIR — AÇIK SORU (Yusuf çalarak): Güvercin Uçuverdi (TRT 395, \"Misget\") notasında karar Fa♯, donanım düz Fa♯ ve Do♯. (a) Karar perdesi bağlamada Fa♯ (La'dan 40 koma) mı, Fa♯3 (38) mü? (b) Si natürel mi, Si♭2 mi basılıyor? (c) Do♯ her yerde mi, yalnız çıkışta mı? Kutluğ s. 528: ustaların dizisinde Do♯ var, bu Eviç'e uymaz; Do♯'siz biçim Eviç'e yakın. Yanıta göre iki ayrı kayıt gerekebilir (misket, evic).",
+      "taslak": true,
+      "taslakNedeni": [
+        "dizi henüz çıkarılmadı"
+      ],
+      "donanim": []
+    },
+    {
+      "id": "nihavend",
+      "ad": "Nihavend",
+      "aile": "buselik",
+      "guven": "kaynakta-var",
+      "ornekKarar": "Sol",
+      "ornekPerdeler": [
+        "Sol",
+        "La",
+        "Si♭",
+        "Do",
+        "Re",
+        "Mi♭",
+        "Fa"
+      ],
+      "dizi": [
+        0,
+        9,
+        13,
+        22,
+        31,
+        35,
+        44
+      ],
+      "diziKaynagi": null,
+      "inisFarki": null,
+      "guclu": 31,
+      "yeden": 49,
+      "seyir": null,
+      "baslangic": null,
+      "ayakAdlari": [],
+      "bati": {
+        "mod": "aeolian / armonik minör",
+        "fark": "yeden Fa♯",
+        "akorlar": [
+          "Gm",
+          "Cm",
+          "D",
+          "D7",
+          "E♭",
+          "F",
+          "B♭"
+        ],
+        "kacin": []
+      },
+      "kaynak": "AEU tarifi (Buselik'in Sol'e göçürülmüşü).",
+      "not": null,
+      "taslak": false,
+      "taslakNedeni": null,
+      "donanim": []
+    }
+  ],
+  "kaynak": "Makamist / usul-prototip: data/sozluk/makamlar.yaml (sürüm 4)",
+  "tarih": "2026-12-03"
+}

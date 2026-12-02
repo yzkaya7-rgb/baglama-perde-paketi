@@ -1,0 +1,192 @@
+{
+  "aciklama": "Kısa sap bağlamanın bir sekizlideki 17 perdesi. Koma, açık telden uzaklıktır (53'lük koma; 1 koma = 22,64 sent). Bütün tellerde aynı perde bağı aynı aralığı verir.",
+  "birim": {
+    "oktav": 53,
+    "komaSent": 22.6415,
+    "frekans": "f = f_açık · 2^(koma/53)"
+  },
+  "dizilis": "Perde aralıkları (koma): 4,3,2,4,3,2,4,4,3,2,4,3,2,4,4,3,2 — Yener'in dizilişi",
+  "guven": "ölçüldü — Yusuf Ziya Kaya'nın kısa sap bağlamasında dizi kaydı (38 perde, tablodan ortalama sapma 0,52 koma) ve akort cihazı okuması",
+  "sekizlidenSonra": "18. perdeden sonra aynı diziliş bir sekizli tizde tekrar eder (koma + 53).",
+  "alanlar": {
+    "komaAciktan": "kuramsal yer (ölçümle doğrulandı)",
+    "adAcikTelLaIken": "açık tel La'ya akortluyken bu perdenin THM adı; rakam koma sayısıdır (Si♭2 = Si'den 2 koma pes)",
+    "olculenKomaOrtalama": "üç teldeki kayıtlardan hesaplanan ortalama (koma = 53·log2(f/f_açık)); kayıtta o perde yoksa null",
+    "mirasisazKoma": "Miras-ı Saz demo sayfasındaki değer (demo.js, OKTAV_PERDE)",
+    "fark": "komaAciktan − mirasisazKoma"
+  },
+  "perdeler": [
+    {
+      "perde": 1,
+      "komaAciktan": 4,
+      "sentAciktan": 90.6,
+      "adAcikTelLaIken": "Si♭",
+      "olculenKomaOrtalama": 4.38,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 4,
+      "fark": 0
+    },
+    {
+      "perde": 2,
+      "komaAciktan": 7,
+      "sentAciktan": 158.5,
+      "adAcikTelLaIken": "Si♭2",
+      "olculenKomaOrtalama": 6.52,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 8,
+      "fark": -1
+    },
+    {
+      "perde": 3,
+      "komaAciktan": 9,
+      "sentAciktan": 203.8,
+      "adAcikTelLaIken": "Si",
+      "olculenKomaOrtalama": 9.01,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 9,
+      "fark": 0
+    },
+    {
+      "perde": 4,
+      "komaAciktan": 13,
+      "sentAciktan": 294.3,
+      "adAcikTelLaIken": "Do",
+      "olculenKomaOrtalama": 12.79,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 13,
+      "fark": 0
+    },
+    {
+      "perde": 5,
+      "komaAciktan": 16,
+      "sentAciktan": 362.3,
+      "adAcikTelLaIken": "Do♯3",
+      "olculenKomaOrtalama": 15.59,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 17,
+      "fark": -1
+    },
+    {
+      "perde": 6,
+      "komaAciktan": 18,
+      "sentAciktan": 407.5,
+      "adAcikTelLaIken": "Do♯",
+      "olculenKomaOrtalama": 17.63,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 18,
+      "fark": 0
+    },
+    {
+      "perde": 7,
+      "komaAciktan": 22,
+      "sentAciktan": 498.1,
+      "adAcikTelLaIken": "Re",
+      "olculenKomaOrtalama": 22.09,
+      "olcumSayisi": 3,
+      "mirasisazKoma": 22,
+      "fark": 0
+    },
+    {
+      "perde": 8,
+      "komaAciktan": 26,
+      "sentAciktan": 588.7,
+      "adAcikTelLaIken": "Mi♭",
+      "olculenKomaOrtalama": 26.21,
+      "olcumSayisi": 2,
+      "mirasisazKoma": 26,
+      "fark": 0
+    },
+    {
+      "perde": 9,
+      "komaAciktan": 29,
+      "sentAciktan": 656.6,
+      "adAcikTelLaIken": "Mi♭2",
+      "olculenKomaOrtalama": 28.79,
+      "olcumSayisi": 2,
+      "mirasisazKoma": 27,
+      "fark": 2
+    },
+    {
+      "perde": 10,
+      "komaAciktan": 31,
+      "sentAciktan": 701.9,
+      "adAcikTelLaIken": "Mi",
+      "olculenKomaOrtalama": 31.01,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 31,
+      "fark": 0
+    },
+    {
+      "perde": 11,
+      "komaAciktan": 35,
+      "sentAciktan": 792.5,
+      "adAcikTelLaIken": "Fa",
+      "olculenKomaOrtalama": 35.04,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 35,
+      "fark": 0
+    },
+    {
+      "perde": 12,
+      "komaAciktan": 38,
+      "sentAciktan": 860.4,
+      "adAcikTelLaIken": "Fa♯3",
+      "olculenKomaOrtalama": 37.7,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 39,
+      "fark": -1
+    },
+    {
+      "perde": 13,
+      "komaAciktan": 40,
+      "sentAciktan": 905.7,
+      "adAcikTelLaIken": "Fa♯",
+      "olculenKomaOrtalama": 39.84,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 40,
+      "fark": 0
+    },
+    {
+      "perde": 14,
+      "komaAciktan": 44,
+      "sentAciktan": 996.2,
+      "adAcikTelLaIken": "Sol",
+      "olculenKomaOrtalama": 44.15,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 44,
+      "fark": 0
+    },
+    {
+      "perde": 15,
+      "komaAciktan": 48,
+      "sentAciktan": 1086.8,
+      "adAcikTelLaIken": "La♭",
+      "olculenKomaOrtalama": 48.64,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 48,
+      "fark": 0
+    },
+    {
+      "perde": 16,
+      "komaAciktan": 51,
+      "sentAciktan": 1154.7,
+      "adAcikTelLaIken": "La♭2",
+      "olculenKomaOrtalama": 50.82,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 49,
+      "fark": 2
+    },
+    {
+      "perde": 17,
+      "komaAciktan": 53,
+      "sentAciktan": 1200.0,
+      "adAcikTelLaIken": "La (sekizli)",
+      "olculenKomaOrtalama": 53.1,
+      "olcumSayisi": 1,
+      "mirasisazKoma": 53,
+      "fark": 0
+    }
+  ],
+  "kaynak": "Makamist / usul-prototip: data/sozluk/perdeler.yaml (baglama-17) + baglama-ses-haritasi",
+  "tarih": "2026-12-03"
+}

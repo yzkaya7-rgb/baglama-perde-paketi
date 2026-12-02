@@ -1,0 +1,513 @@
+{
+  "aciklama": "Hangi telin hangi perdesi hangi notayı ve hangi frekansı verir. Frekanslar kayıttan ölçülmüştür (karar La kiti). Yazım kararı La sabittir: nota adları La kararda akortlu bağlamanın adlarıdır.",
+  "yazimKurali": "Yazım kararı La SABİTTİR: perde adları ve portedeki yerleri her zaman La kararda akortlu bağlamanın adlandırmasıdır, karar sesi seçimi bunu değiştirmez. Karar La portede La4'tür. Frekanslar kitin kendi akordundan (karar La) ölçülmüştür; bu yüzden yazılan nota ile duyulan tizlik ayrışır.",
+  "karar": "La",
+  "kararFrekansiYazim": 220,
+  "olculenKararHz": 220.12,
+  "yaziliKoma": "portedeki yazılı yerin La4'ten (karar) koma uzaklığı. Kayıtlar duyulan tizlikte olduğu için yazılı ve duyulan oktav ayrışabilir.",
+  "duzen": "Bozuk düzen, karar La: en üst tel (bam) La · orta tel Sol · en alt tel Re",
+  "esses": "Orta telin 10. perdesi, en alt telin boş teliyle aynı notadır (bir oktav tiz); çalımda o ses en alt telin boş teliyle verilir. Bu yüzden orta telde 0–9 kullanılır.",
+  "kayitliKararlar": [
+    "Do",
+    "La"
+  ],
+  "teller": [
+    {
+      "id": "ust",
+      "ad": "En üst tel",
+      "rol": "bam (dem)",
+      "acikNota": "La",
+      "acikHz": 109.92,
+      "ezgideKullanilanPerdeler": [
+        0,
+        7
+      ],
+      "perdeler": [
+        {
+          "perde": 0,
+          "nota": "La",
+          "bilimsel": "La4",
+          "ariza": "natürel",
+          "yaziliKoma": 0,
+          "hzOlculen": 109.92,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_lap_enusttel.wav",
+            "La": "sesler/la-karar/baglama_lap_enusttel.wav"
+          }
+        },
+        {
+          "perde": 1,
+          "nota": "Si♭",
+          "bilimsel": "Si4",
+          "ariza": "♭",
+          "yaziliKoma": 4,
+          "hzOlculen": 116.66,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sibp_enusttel.wav",
+            "La": "sesler/la-karar/baglama_sibp_enusttel.wav"
+          }
+        },
+        {
+          "perde": 2,
+          "nota": "Si♭2",
+          "bilimsel": "Si4",
+          "ariza": "♭2",
+          "yaziliKoma": 7,
+          "hzOlculen": 120.08,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sib2p_enusttel.wav",
+            "La": "sesler/la-karar/baglama_sib2p_enusttel.wav"
+          }
+        },
+        {
+          "perde": 3,
+          "nota": "Si",
+          "bilimsel": "Si4",
+          "ariza": "natürel",
+          "yaziliKoma": 9,
+          "hzOlculen": 124.01,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sip_enusttel.wav",
+            "La": "sesler/la-karar/baglama_sip_enusttel.wav"
+          }
+        },
+        {
+          "perde": 4,
+          "nota": "Do",
+          "bilimsel": "Do5",
+          "ariza": "natürel",
+          "yaziliKoma": 13,
+          "hzOlculen": 130.2,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dop_enusttel.wav",
+            "La": "sesler/la-karar/baglama_dop_enusttel.wav"
+          }
+        },
+        {
+          "perde": 5,
+          "nota": "Do♯3",
+          "bilimsel": "Do5",
+          "ariza": "♯3",
+          "yaziliKoma": 16,
+          "hzOlculen": 135.11,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dod3p_enusttel.wav",
+            "La": "sesler/la-karar/baglama_dod3p_enusttel.wav"
+          }
+        },
+        {
+          "perde": 6,
+          "nota": "Do♯",
+          "bilimsel": "Do5",
+          "ariza": "♯",
+          "yaziliKoma": 18,
+          "hzOlculen": 139.01,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dodp_enusttel.wav",
+            "La": "sesler/la-karar/baglama_dodp_enusttel.wav"
+          }
+        },
+        {
+          "perde": 7,
+          "nota": "Re",
+          "bilimsel": "Re5",
+          "ariza": "natürel",
+          "yaziliKoma": 22,
+          "hzOlculen": 146.98,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_rep_enusttel.wav",
+            "La": "sesler/la-karar/baglama_rep_enusttel.wav"
+          }
+        }
+      ]
+    },
+    {
+      "id": "orta",
+      "ad": "Orta tel",
+      "rol": "ezgi başlangıcı",
+      "acikNota": "Sol",
+      "acikHz": 195.86,
+      "ezgideKullanilanPerdeler": [
+        0,
+        9
+      ],
+      "perdeler": [
+        {
+          "perde": 0,
+          "nota": "Sol",
+          "bilimsel": "Sol4",
+          "ariza": "natürel",
+          "yaziliKoma": -9,
+          "hzOlculen": 195.86,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_solp_ortatel.wav",
+            "La": "sesler/la-karar/baglama_solp_ortatel.wav"
+          }
+        },
+        {
+          "perde": 1,
+          "nota": "La♭",
+          "bilimsel": "La4",
+          "ariza": "♭",
+          "yaziliKoma": -5,
+          "hzOlculen": 207.13,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_labp_ortatel.wav",
+            "La": "sesler/la-karar/baglama_labp_ortatel.wav"
+          }
+        },
+        {
+          "perde": 2,
+          "nota": "La♭2",
+          "bilimsel": "La4",
+          "ariza": "♭2",
+          "yaziliKoma": -2,
+          "hzOlculen": 212.88,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_lab2p_ortatel.wav",
+            "La": "sesler/la-karar/baglama_lab2p_ortatel.wav"
+          }
+        },
+        {
+          "perde": 3,
+          "nota": "La",
+          "bilimsel": "La4",
+          "ariza": "natürel",
+          "yaziliKoma": 0,
+          "hzOlculen": 220.15,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_la_ortatel.wav",
+            "La": "sesler/la-karar/baglama_la_ortatel.wav"
+          }
+        },
+        {
+          "perde": 4,
+          "nota": "Si♭",
+          "bilimsel": "Si4",
+          "ariza": "♭",
+          "yaziliKoma": 4,
+          "hzOlculen": 231.18,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sib_ortatel.wav",
+            "La": "sesler/la-karar/baglama_sib_ortatel.wav"
+          }
+        },
+        {
+          "perde": 5,
+          "nota": "Si♭2",
+          "bilimsel": "Si4",
+          "ariza": "♭2",
+          "yaziliKoma": 7,
+          "hzOlculen": 239.87,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sib2_ortatel.wav",
+            "La": "sesler/la-karar/baglama_sib2_ortatel.wav"
+          }
+        },
+        {
+          "perde": 6,
+          "nota": "Si",
+          "bilimsel": "Si4",
+          "ariza": "natürel",
+          "yaziliKoma": 9,
+          "hzOlculen": 246.01,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_si_ortatel.wav",
+            "La": "sesler/la-karar/baglama_si_ortatel.wav"
+          }
+        },
+        {
+          "perde": 7,
+          "nota": "Do",
+          "bilimsel": "Do5",
+          "ariza": "natürel",
+          "yaziliKoma": 13,
+          "hzOlculen": 261.38,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_do_ortatel.wav",
+            "La": "sesler/la-karar/baglama_do_ortatel.wav"
+          }
+        },
+        {
+          "perde": 8,
+          "nota": "Do♯",
+          "bilimsel": "Do5",
+          "ariza": "♯",
+          "yaziliKoma": 18,
+          "hzOlculen": 276.13,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dod_ortatel.wav",
+            "La": "sesler/la-karar/baglama_dod_ortatel.wav"
+          }
+        },
+        {
+          "perde": 9,
+          "nota": "Re♭2",
+          "bilimsel": "Re5",
+          "ariza": "♭2",
+          "yaziliKoma": 20,
+          "hzOlculen": 285.54,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dod_ortatel_2.wav",
+            "La": "sesler/la-karar/baglama_dod_ortatel_2.wav"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alt",
+      "ad": "En alt tel",
+      "rol": "ezgi",
+      "acikNota": "Re",
+      "acikHz": 146.83,
+      "ezgideKullanilanPerdeler": [
+        0,
+        19
+      ],
+      "perdeler": [
+        {
+          "perde": 0,
+          "nota": "Re",
+          "bilimsel": "Re5",
+          "ariza": "natürel",
+          "yaziliKoma": 22,
+          "hzOlculen": 146.83,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_rep_enalttel.wav",
+            "La": "sesler/la-karar/baglama_rep_enalttel.wav"
+          }
+        },
+        {
+          "perde": 1,
+          "nota": "Mi♭",
+          "bilimsel": "Mi5",
+          "ariza": "♭",
+          "yaziliKoma": 26,
+          "hzOlculen": 155.33,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_mibp_enalttel.wav",
+            "La": "sesler/la-karar/baglama_mibp_enalttel.wav"
+          }
+        },
+        {
+          "perde": 2,
+          "nota": "Mi♭2",
+          "bilimsel": "Mi5",
+          "ariza": "♭2",
+          "yaziliKoma": 29,
+          "hzOlculen": 159.69,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_mib2p_enalttel.wav",
+            "La": "sesler/la-karar/baglama_mib2p_enalttel.wav"
+          }
+        },
+        {
+          "perde": 3,
+          "nota": "Mi",
+          "bilimsel": "Mi5",
+          "ariza": "natürel",
+          "yaziliKoma": 31,
+          "hzOlculen": 164.86,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_mip_enalttel.wav",
+            "La": "sesler/la-karar/baglama_mip_enalttel.wav"
+          }
+        },
+        {
+          "perde": 4,
+          "nota": "Fa",
+          "bilimsel": "Fa5",
+          "ariza": "natürel",
+          "yaziliKoma": 35,
+          "hzOlculen": 173.49,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_fap_enalttel.wav",
+            "La": "sesler/la-karar/baglama_fap_enalttel.wav"
+          }
+        },
+        {
+          "perde": 5,
+          "nota": "Fa♯3",
+          "bilimsel": "Fa5",
+          "ariza": "♯3",
+          "yaziliKoma": 38,
+          "hzOlculen": 179.84,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_fad3p_enalttel.wav",
+            "La": "sesler/la-karar/baglama_fad3p_enalttel.wav"
+          }
+        },
+        {
+          "perde": 6,
+          "nota": "Fa♯",
+          "bilimsel": "Fa5",
+          "ariza": "♯",
+          "yaziliKoma": 40,
+          "hzOlculen": 184.64,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_fadp_enalttel.wav",
+            "La": "sesler/la-karar/baglama_fadp_enalttel.wav"
+          }
+        },
+        {
+          "perde": 7,
+          "nota": "Sol",
+          "bilimsel": "Sol5",
+          "ariza": "natürel",
+          "yaziliKoma": 44,
+          "hzOlculen": 195.74,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_solp_enalttel.wav",
+            "La": "sesler/la-karar/baglama_solp_enalttel.wav"
+          }
+        },
+        {
+          "perde": 8,
+          "nota": "La♭",
+          "bilimsel": "La5",
+          "ariza": "♭",
+          "yaziliKoma": 48,
+          "hzOlculen": 206.73,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_labp_enalttel.wav",
+            "La": "sesler/la-karar/baglama_labp_enalttel.wav"
+          }
+        },
+        {
+          "perde": 9,
+          "nota": "La♭2",
+          "bilimsel": "La5",
+          "ariza": "♭2",
+          "yaziliKoma": 51,
+          "hzOlculen": 213.87,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_lab2p_enalttel.wav",
+            "La": "sesler/la-karar/baglama_lab2p_enalttel.wav"
+          }
+        },
+        {
+          "perde": 10,
+          "nota": "La",
+          "bilimsel": "La5",
+          "ariza": "natürel",
+          "yaziliKoma": 53,
+          "hzOlculen": 220.26,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_la_enalttel.wav",
+            "La": "sesler/la-karar/baglama_la_enalttel.wav"
+          }
+        },
+        {
+          "perde": 11,
+          "nota": "Si♭",
+          "bilimsel": "Si5",
+          "ariza": "♭",
+          "yaziliKoma": 57,
+          "hzOlculen": 232.2,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sib_enalttel.wav",
+            "La": "sesler/la-karar/baglama_sib_enalttel.wav"
+          }
+        },
+        {
+          "perde": 12,
+          "nota": "Si♭2",
+          "bilimsel": "Si5",
+          "ariza": "♭2",
+          "yaziliKoma": 60,
+          "hzOlculen": 240.39,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_sib2_enalttel.wav",
+            "La": "sesler/la-karar/baglama_sib2_enalttel.wav"
+          }
+        },
+        {
+          "perde": 13,
+          "nota": "Si",
+          "bilimsel": "Si5",
+          "ariza": "natürel",
+          "yaziliKoma": 62,
+          "hzOlculen": 247.24,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_si_enalttel.wav",
+            "La": "sesler/la-karar/baglama_si_enalttel.wav"
+          }
+        },
+        {
+          "perde": 14,
+          "nota": "Do",
+          "bilimsel": "Do6",
+          "ariza": "natürel",
+          "yaziliKoma": 66,
+          "hzOlculen": 261.55,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_do_enalttel.wav",
+            "La": "sesler/la-karar/baglama_do_enalttel.wav"
+          }
+        },
+        {
+          "perde": 15,
+          "nota": "Do♯",
+          "bilimsel": "Do6",
+          "ariza": "♯",
+          "yaziliKoma": 71,
+          "hzOlculen": 277.4,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dod_enalttel.wav",
+            "La": "sesler/la-karar/baglama_dod_enalttel.wav"
+          }
+        },
+        {
+          "perde": 16,
+          "nota": "Re♭2",
+          "bilimsel": "Re6",
+          "ariza": "♭2",
+          "yaziliKoma": 73,
+          "hzOlculen": 285.42,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_dod_enalttel_2.wav",
+            "La": "sesler/la-karar/baglama_dod_enalttel_2.wav"
+          }
+        },
+        {
+          "perde": 17,
+          "nota": "Re",
+          "bilimsel": "Re6",
+          "ariza": "natürel",
+          "yaziliKoma": 75,
+          "hzOlculen": 294.04,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_re_enalttel.wav",
+            "La": "sesler/la-karar/baglama_re_enalttel.wav"
+          }
+        },
+        {
+          "perde": 18,
+          "nota": "Mi♭",
+          "bilimsel": "Mi6",
+          "ariza": "♭",
+          "yaziliKoma": 79,
+          "hzOlculen": 310.18,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_mib_enalttel.wav",
+            "La": "sesler/la-karar/baglama_mib_enalttel.wav"
+          }
+        },
+        {
+          "perde": 19,
+          "nota": "Mi",
+          "bilimsel": "Mi6",
+          "ariza": "natürel",
+          "yaziliKoma": 84,
+          "hzOlculen": 329.26,
+          "kayit": {
+            "Do": "sesler/do-karar/baglama_mi_enalttel.wav",
+            "La": "sesler/la-karar/baglama_mi_enalttel.wav"
+          }
+        }
+      ]
+    }
+  ],
+  "kaynak": "Makamist / usul-prototip: data/sozluk/baglama-ses-haritasi.yaml",
+  "tarih": "2026-12-03"
+}

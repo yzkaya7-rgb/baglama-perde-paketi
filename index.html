@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kısa sap bağlama — perde, makam ve çalım paneli</title>
+<meta name="description" content="Kısa sap bağlamanın ölçülmüş 17 perdesi, 25 THM makamı ve çalım kuralları. Miras-ı Saz için hazırlanmış açık (CC0) paket.">
+<style>
+  :root {
+    --zemin: #f6f1e7; --kart: #fffdf8; --murekkep: #2b2118; --soluk: #8a7a68; --cizgi: #dccfbb;
+    --ahsap: #8a5a2b; --ahsap-koyu: #5e3b19; --kemik: #efe3cc; --tel: #c9c2b4;
+    --karar: #c8901a; --guclu: #3f7f4f; --makam: #b5562c; --ikame: #2f6b9a; --miras: #c0392b;
+    --golge: 0 1px 2px rgba(60,40,20,.08), 0 4px 14px rgba(60,40,20,.06);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--zemin); color: var(--murekkep);
+         font: 15px/1.55 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+  header { padding: 28px 24px 8px; max-width: 1120px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: .2px; }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  .alt-baslik { color: var(--soluk); margin: 0; }
+  main { max-width: 1120px; margin: 0 auto; padding: 8px 24px 48px; display: grid; gap: 18px; }
+  .kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 12px; padding: 18px; box-shadow: var(--golge); }
+  .denetim { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
+  .denetim label { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+  select, button { font: inherit; font-size: 14px; }
+  select { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--cizgi); background: #fff; }
+  button { padding: 7px 14px; border-radius: 8px; border: 1px solid var(--ahsap); background: var(--ahsap); color: #fff; cursor: pointer; }
+  button.ikincil { background: #fff; color: var(--ahsap-koyu); }
+  button:disabled { opacity: .45; cursor: default; }
+  .gecis { display: inline-flex; border: 1px solid var(--cizgi); border-radius: 8px; overflow: hidden; }
+  .gecis button { border: 0; border-radius: 0; background: #fff; color: var(--murekkep); padding: 6px 12px; }
+  .gecis button[aria-pressed="true"] { background: var(--ahsap-koyu); color: #fff; }
+  #sap-kap { overflow-x: auto; }
+  svg { display: block; width: 100%; min-width: 860px; height: auto; user-select: none; }
+  .konum { cursor: pointer; }
+  .konum:hover circle { stroke: var(--murekkep); stroke-width: 1.5; }
+  .konum.caliyor circle { stroke: var(--murekkep); stroke-width: 3; }
+  .lejant { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--soluk); margin-top: 10px; }
+  .lejant span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+  .bilgi { font-size: 14px; color: var(--soluk); margin: 8px 0 0; min-height: 22px; }
+  .bilgi b { color: var(--murekkep); }
+  .seyir { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .seyir .n { border: 1px solid var(--cizgi); border-radius: 8px; padding: 4px 8px; font-size: 13px; background: #fff; }
+  .seyir .n small { display: block; color: var(--soluk); font-size: 11px; }
+  .seyir .n.kural { border-color: var(--ikame); }
+  .seyir .n.yok { border-style: dashed; color: var(--soluk); }
+  .seyir .n.caliyor { background: var(--kemik); }
+  .izgara { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .kural-liste { margin: 0; padding-left: 18px; }
+  .kural-liste li { margin-bottom: 8px; }
+  .etiket { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 10px; background: var(--kemik); color: var(--ahsap-koyu); margin-right: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid var(--cizgi); padding: 5px 6px; text-align: right; }
+  th:first-child, td:first-child, #perde-tablo th:nth-child(2), #perde-tablo td:nth-child(2) { text-align: left; }
+  th { color: var(--soluk); font-weight: normal; }
+  td.f { color: var(--miras); font-weight: bold; }
+  .cizelge-kap { overflow-x: auto; }
+  .cizelge td.oynat { cursor: pointer; }
+  .cizelge td.oynat:hover { background: var(--kemik); }
+  .cizelge td.mk { font-weight: bold; color: var(--makam); }
+  footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 40px; color: var(--soluk); font-size: 13px; }
+  a { color: var(--ahsap-koyu); }
+  .hata { color: var(--miras); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kısa sap bağlama — perde, makam ve çalım paneli</h1>
+  <p class="alt-baslik">Ölçülmüş 17 perde · 25 THM makamı · çalım kuralları · gerçek perde kayıtları. Yazım kararı La.</p>
+</header>
+
+<main>
+  <section class="kart">
+    <div class="denetim">
+      <label>Makam <select id="makam"></select></label>
+      <label>Kayıt seti
+        <span class="gecis" id="kit">
+          <button data-kit="La" aria-pressed="true">La karar</button>
+          <button data-kit="Do" aria-pressed="false">Do karar</button>
+        </span>
+      </label>
+      <label><input type="checkbox" id="kurallar" checked> Çalım kuralları (B, C)</label>
+      <label><input type="checkbox" id="miras"> Miras-ı Saz demo perdelerini göster</label>
+      <span style="flex:1"></span>
+      <button id="cal">▶ Seyri çal</button>
+      <button id="dur" class="ikincil" disabled>■ Dur</button>
+    </div>
+    <div id="sap-kap"><svg id="sap" viewBox="0 0 1060 250" aria-label="Bağlama sapı"></svg></div>
+    <div class="lejant">
+      <span style="--c: var(--karar)">karar</span>
+      <span style="--c: var(--guclu)">güçlü</span>
+      <span style="--c: var(--makam)">makamın perdesi</span>
+      <span style="--c: var(--ikame)">kuralla çalınan konum</span>
+      <span style="--c: #e7ddca">öteki perdeler</span>
+    </div>
+    <p class="bilgi" id="bilgi">Bir perdeye dokunun: kaydı çalar ve konumu gösterir.</p>
+    <div class="seyir" id="seyir"></div>
+  </section>
+
+  <section class="izgara">
+    <div class="kart">
+      <h2>Çalım kuralları</h2>
+      <ol class="kural-liste" type="A">
+        <li><b>Sol'ün altındaki pes notalar.</b> Portede Sol4'ün altına inen notalar (Fa♯, Fa♯3, Fa, Mi, Mi♭2, Mi♭, Re) alt telde aynı adlı perdeden, bir sekizli tizden çalınır. El alt telin 7. perdesindeki Sol'den boş Re'ye doğru iner. <span class="etiket">pratik icra yaklaşımı</span> Bu kural olmadan bu türküler kısa sapta çalınamaz.</li>
+        <li><b>Do:</b> orta telin 7. perdesi yerine üst (La) telin 4. perdesi, bir sekizli pes.</li>
+        <li><b>Do♯:</b> orta telin 8. perdesi yerine üst telin 6. perdesi, bir sekizli pes.</li>
+        <li><b>Do♯3:</b> kuramdaki yer ezgi tellerinde yok. İcrada Do♯ perdesi basılır, notadaki ad Do♯3 kalır.</li>
+      </ol>
+      <p class="bilgi">Ezgi orta telin boşundan (Sol) başlar, orta telde 9. perdeye kadar çıkar, sonra alt tele geçer. Üst tel (bam) dem verir; ezgide yalnız B ve C kurallarında kullanılır.</p>
+      <div class="seyir" id="pes"></div>
+    </div>
+    <div class="kart">
+      <h2>Perde yerleri: ölçülen ve demo</h2>
+      <p class="bilgi" style="margin-top:0">Açık telden koma (53'lük). Ölçülen değer, üç teldeki kayıtlardan hesaplanan ortalamadır.</p>
+      <table id="perde-tablo"><thead><tr><th>Perde</th><th>Ad (açık tel La)</th><th>Tablo</th><th>Ölçülen</th><th>Miras-ı Saz</th><th>Sent</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <section class="kart">
+    <h2>Çizelge — her telde her perdenin sesi</h2>
+    <p class="bilgi" style="margin-top:0">Bozuk düzen, karar La: üst tel (bam) La · orta tel Sol · alt tel Re. Hücreye dokunmak kaydı çalar. Frekanslar seçili kayıt setinin değil, La karar setinin ölçümüdür.</p>
+    <div class="cizelge-kap"><table class="cizelge" id="cizelge"></table></div>
+  </section>
+</main>
+
+<footer>
+  Veri ve kayıtlar: Yusuf Ziya Kaya, Makamist projesi (2026). CC0 — dilediğiniz gibi kullanın.
+  Rapor, veri ve kaynak kodu: <a href="https://github.com/yzkaya7-rgb/baglama-perde-paketi">GitHub deposu</a>
+</footer>
+
+<script>
+// ----------------------------------------------------------------------------
+// Bu sayfa bağımsızdır: yalnız veri/*.json dosyalarını ve sesler/ kayıtlarını okur.
+// Müzik değeri üretmez; perde, frekans ve makam dizileri veri dosyalarındandır.
+// Burada yalnız "hangi konum, hangi sırayla" sorusu yanıtlanır.
+// ----------------------------------------------------------------------------
+const $ = (s) => document.querySelector(s);
+const OKTAV = 53;
+const mod53 = (k) => ((k % OKTAV) + OKTAV) % OKTAV;
+const TEL_SIRA = ['ust', 'orta', 'alt'];             // ekranda yukarıdan aşağı
+const KISA_AD = { ust: 'Üst tel', orta: 'Orta tel', alt: 'Alt tel' };
+const EZGI = { orta: [0, 9], alt: [0, 19] };          // ezgide kullanılan perde aralığı
+const KURAL_BC = { 'orta:7': { tel: 'ust', perde: 4, kural: 'B' }, 'orta:8': { tel: 'ust', perde: 6, kural: 'C' } };
+const ICRA_ESLEME = { 16: 18 };                        // Kural D: Do♯3 → Do♯ perdesi
+const SEKIZLIK = 0.42;                                 // seyirde nota süresi (sn)
+
+let V = {};             // veri
+let kit = 'La';
+let makam = null;
+let rolHaritasi = new Map();
+let calmaSayaci = 0;
+const tampon = new Map();
+let ses = null;
+
+async function veriYukle() {
+  const ad = ['perdeler', 'ses-haritasi', 'makamlar', 'calim-kurallari'];
+  const json = await Promise.all(ad.map((a) => fetch(`veri/${a}.json`).then((r) => {
+    if (!r.ok) throw new Error(a + '.json okunamadı');
+    return r.json();
+  })));
+  [V.perdeler, V.harita, V.makamlar, V.kurallar] = json;
+  V.tel = Object.fromEntries(V.harita.teller.map((t) => [t.id, t]));
+  // Yazım adı → koma (açık tel La iken): La 0, Si♭ 4, Si♭2 7 ...
+  V.adKoma = { La: 0 };
+  for (const p of V.perdeler.perdeler) if (p.perde < 17) V.adKoma[p.adAcikTelLaIken] = p.komaAciktan;
+}
+
+// ---------------------------------------------------------------- ses
+function sesBaglami() {
+  if (!ses) ses = new (window.AudioContext || window.webkitAudioContext)();
+  if (ses.state === 'suspended') ses.resume();
+  return ses;
+}
+async function tamponAl(yol) {
+  if (!tampon.has(yol)) {
+    tampon.set(yol, fetch(yol).then((r) => r.arrayBuffer()).then((b) => sesBaglami().decodeAudioData(b)));
+  }
+  return tampon.get(yol);
+}
+function kayitYolu(tel, perde) {
+  const p = V.tel[tel].perdeler.find((x) => x.perde === perde);
+  return p && (p.kayit[kit] || p.kayit.La);
+}
+async function konumCal(tel, perde, zaman = 0, sure = 1.6) {
+  const yol = kayitYolu(tel, perde);
+  if (!yol) return;
+  const ctx = sesBaglami();
+  const buf = await tamponAl(yol);
+  const kaynak = ctx.createBufferSource();
+  const kazanc = ctx.createGain();
+  kaynak.buffer = buf;
+  const t = Math.max(ctx.currentTime, zaman || ctx.currentTime);
+  kazanc.gain.setValueAtTime(0.9, t);
+  kazanc.gain.setTargetAtTime(0, t + sure, 0.08);
+  kaynak.connect(kazanc).connect(ctx.destination);
+  kaynak.start(t);
+  kaynak.stop(t + sure + 0.6);
+  aktif.add(kaynak);
+  kaynak.onended = () => aktif.delete(kaynak);
+}
+const aktif = new Set();
+function hepsiniSustur() {
+  for (const k of aktif) { try { k.stop(); } catch { /* zaten durmuş */ } }
+  aktif.clear();
+}
+
+// ---------------------------------------------------------------- makam
+function makamKarari(m) {
+  let ad = m.ornekKarar;
+  if (!ad && m.diziKaynagi) ad = V.makamlar.makamlar.find((x) => x.id === m.diziKaynagi)?.ornekKarar;
+  ad = ad || 'La';
+  const n = V.adKoma[ad] ?? 0;
+  // Gösterim kuralı: karar, sazda (Kural A dahil) çalınabilen en pes yerine konur.
+  return { ad, koma: n - OKTAV >= -31 ? n - OKTAV : n };
+}
+function rolleriKur() {
+  rolHaritasi = new Map();
+  if (!makam) return;
+  const { koma: k } = makamKarari(makam);
+  const ekle = (d, rol) => {
+    const pc = mod53(k + d);
+    if (!rolHaritasi.has(pc) || rol !== 'makam') rolHaritasi.set(pc, rol);
+  };
+  for (const d of makam.dizi) ekle(d, 'makam');
+  for (const d of Object.values(makam.inisFarki || {})) ekle(d, 'makam');
+  if (makam.guclu != null) ekle(makam.guclu, 'guclu');
+  ekle(0, 'karar');
+}
+function konumRolu(p) {
+  if (!makam) return '';
+  return rolHaritasi.get(mod53(p.yaziliKoma)) || '';
+}
+
+// Bir yazılı koma için çalınacak konum. Çalım kuralları burada uygulanır.
+function konumBul(yazili) {
+  const hedef = ICRA_ESLEME[mod53(yazili)] != null ? yazili - mod53(yazili) + ICRA_ESLEME[mod53(yazili)] : yazili;
+  let kural = '';
+  let aranan = hedef;
+  if (hedef < -9 && hedef >= -31) { aranan = hedef + OKTAV; kural = 'A'; }   // Kural A
+  const bul = (tel) => V.tel[tel].perdeler.find((p) => p.yaziliKoma === aranan && p.perde >= EZGI[tel][0] && p.perde <= EZGI[tel][1]);
+  let p = null, tel = null;
+  if (!kural && (p = bul('orta'))) tel = 'orta';
+  else if ((p = bul('alt'))) tel = 'alt';
+  if (!p) return null;
+  const calan = { tel, perde: p.perde, nota: p.nota, kural };
+  const bc = KURAL_BC[`${tel}:${p.perde}`];
+  if (bc && $('#kurallar').checked) Object.assign(calan, { tel: bc.tel, perde: bc.perde, kural: bc.kural });
+  return calan;
+}
+function seyirKur() {
+  if (!makam) return [];
+  const { koma: k } = makamKarari(makam);
+  const cikis = [...makam.dizi, OKTAV];
+  const inis = [...cikis].reverse().map((d) => (makam.inisFarki?.[d] != null ? makam.inisFarki[d] : d));
+  return [...cikis, ...inis.slice(1)].map((d) => ({ yazili: k + d, konum: konumBul(k + d) }));
+}
+
+// ---------------------------------------------------------------- çizim
+const SVG = 'http://www.w3.org/2000/svg';
+const el = (ad, ozn = {}, ust) => {
+  const e = document.createElementNS(SVG, ad);
+  for (const [a, d] of Object.entries(ozn)) e.setAttribute(a, d);
+  if (ust) ust.appendChild(e);
+  return e;
+};
+const ES = 120, BOY = 1600;                          // eşik x, sanal tel boyu
+const perdeX = (komaAciktan) => ES + BOY * (1 - 2 ** (-komaAciktan / OKTAV));
+const TEL_Y = { ust: 70, orta: 125, alt: 180 };
+
+function sapCiz() {
+  const svg = $('#sap');
+  svg.innerHTML = '';
+  // Perde konumları: alt telin ölçülen perde listesinden (yazılı koma − açık tel).
+  const alt = V.tel.alt.perdeler;
+  const acik = alt[0].yaziliKoma;
+  const bag = alt.map((p) => ({ no: p.perde, koma: p.yaziliKoma - acik }));
+  const sonX = perdeX(bag[bag.length - 1].koma) + 30;
+  el('rect', { x: ES - 6, y: 38, width: sonX - ES + 6, height: 174, rx: 10, fill: 'var(--ahsap)' }, svg);
+  el('rect', { x: ES - 10, y: 34, width: 10, height: 182, rx: 3, fill: 'var(--kemik)' }, svg);
+  for (const b of bag.slice(1)) {
+    const x = perdeX(b.koma);
+    el('line', { x1: x, y1: 40, x2: x, y2: 210, stroke: '#d8c7a6', 'stroke-width': 2.2 }, svg);
+    const t = el('text', { x, y: 230, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--soluk)' }, svg);
+    t.textContent = b.no;
+  }
+  if ($('#miras').checked) {
+    const m = [0, ...V.perdeler.perdeler.map((p) => p.mirasisazKoma)];
+    const ust = m.concat(m.slice(1).map((k) => k + OKTAV)).filter((k) => k > 0 && perdeX(k) < sonX);
+    for (const k of ust) {
+      const x = perdeX(k);
+      el('line', { x1: x, y1: 36, x2: x, y2: 214, stroke: 'var(--miras)', 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }, svg);
+    }
+  }
+  for (const id of TEL_SIRA) {
+    const tel = V.tel[id];
+    const y = TEL_Y[id];
+    el('line', { x1: ES - 10, y1: y, x2: sonX, y2: y, stroke: 'var(--tel)', 'stroke-width': id === 'ust' ? 3 : 2 }, svg);
+    const ad = el('text', { x: 8, y: y + 4, 'font-size': 13, fill: 'var(--murekkep)' }, svg);
+    ad.textContent = `${KISA_AD[id]} · ${tel.acikNota}`;
+    for (const p of tel.perdeler) {
+      const x = p.perde === 0 ? ES - 22 : (perdeX(bag[p.perde].koma) + perdeX(bag[p.perde - 1].koma)) / 2;
+      const rol = konumRolu(p);
+      const renk = { karar: 'var(--karar)', guclu: 'var(--guclu)', makam: 'var(--makam)' }[rol] || '#e7ddca';
+      const g = el('g', { class: 'konum', 'data-tel': id, 'data-perde': p.perde, tabindex: 0, role: 'button' }, svg);
+      const aralik = p.perde === 0 ? 40 : perdeX(bag[p.perde].koma) - perdeX(bag[p.perde - 1].koma);
+      el('circle', { cx: x, cy: y, r: Math.min(15, aralik / 2 - 1), fill: renk, opacity: makam && !rol ? 0.55 : 1 }, g);
+      const t = el('text', { x, y: y + 4, 'text-anchor': 'middle', 'font-size': aralik < 26 ? 8.5 : 10.5, fill: rol ? '#fff' : 'var(--murekkep)', 'pointer-events': 'none' }, g);
+      t.textContent = p.nota;
+      const ac = () => { konumCal(id, p.perde); bilgiYaz(id, p); };
+      g.addEventListener('click', ac);
+      g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ac(); } });
+    }
+  }
+  // B ve C kurallarının bağlantısı
+  if ($('#kurallar').checked) {
+    for (const [anahtar, h] of Object.entries(KURAL_BC)) {
+      const [tel, perde] = anahtar.split(':');
+      const x1 = (perdeX(bag[+perde].koma) + perdeX(bag[+perde - 1].koma)) / 2;
+      const x2 = (perdeX(bag[h.perde].koma) + perdeX(bag[h.perde - 1].koma)) / 2;
+      el('path', { d: `M${x1} ${TEL_Y[tel] - 16} Q ${(x1 + x2) / 2} ${TEL_Y.ust - 40} ${x2} ${TEL_Y.ust - 16}`, fill: 'none', stroke: 'var(--ikame)', 'stroke-width': 1.5, 'stroke-dasharray': '3 3' }, svg);
+      const t = el('text', { x: (x1 + x2) / 2, y: TEL_Y.ust - 32, 'text-anchor': 'middle', 'font-size': 11, fill: 'var(--ikame)' }, svg);
+      t.textContent = h.kural;
+    }
+  }
+}
+function bilgiYaz(tel, p) {
+  const t = V.tel[tel];
+  const yer = p.perde === 0 ? 'boş tel' : `${p.perde}. perde`;
+  $('#bilgi').innerHTML = `<b>${p.nota}</b> · ${t.ad} · ${yer} · ${p.hzOlculen?.toFixed(2) ?? '—'} Hz (La karar seti) · ${kit} karar kaydı çalıyor`;
+}
+function vurgu(tel, perde, acik) {
+  const g = document.querySelector(`.konum[data-tel="${tel}"][data-perde="${perde}"]`);
+  if (g) g.classList.toggle('caliyor', acik);
+}
+
+// ---------------------------------------------------------------- seyir
+function seyirYaz() {
+  const kap = $('#seyir');
+  kap.innerHTML = '';
+  if (!makam) return;
+  const { ad } = makamKarari(makam);
+  for (const [i, s] of seyirKur().entries()) {
+    const d = document.createElement('div');
+    d.className = 'n' + (s.konum?.kural ? ' kural' : '') + (s.konum ? '' : ' yok');
+    d.dataset.i = i;
+    if (s.konum) {
+      const yer = s.konum.perde === 0 ? 'boş' : s.konum.perde;
+      d.innerHTML = `${s.konum.nota}<small>${KISA_AD[s.konum.tel]} ${yer}${s.konum.kural ? ' · ' + s.konum.kural : ''}</small>`;
+    } else d.innerHTML = `—<small>sazda yok</small>`;
+    kap.appendChild(d);
+  }
+  $('#bilgi').innerHTML = `<b>${makam.ad}</b> · karar ${ad} · ${makam.seyir || ''} ${makam.guven ? '· güven: ' + makam.guven : ''}`;
+}
+function seyirCal() {
+  const sira = seyirKur();
+  if (!sira.length) return;
+  const ctx = sesBaglami();
+  const no = ++calmaSayaci;
+  const bas = ctx.currentTime + 0.15;
+  $('#dur').disabled = false;
+  sira.forEach((s, i) => {
+    const t = bas + i * SEKIZLIK;
+    if (s.konum) konumCal(s.konum.tel, s.konum.perde, t, SEKIZLIK * 0.95);
+    setTimeout(() => {
+      if (no !== calmaSayaci) return;
+      document.querySelectorAll('.seyir .n.caliyor, .konum.caliyor').forEach((e) => e.classList.remove('caliyor'));
+      document.querySelector(`#seyir .n[data-i="${i}"]`)?.classList.add('caliyor');
+      if (s.konum) vurgu(s.konum.tel, s.konum.perde, true);
+      if (i === sira.length - 1) setTimeout(() => { if (no === calmaSayaci) seyirBitir(); }, SEKIZLIK * 1000);
+    }, (t - ctx.currentTime) * 1000);
+  });
+}
+function seyirBitir() {
+  calmaSayaci++;
+  hepsiniSustur();
+  document.querySelectorAll('.caliyor').forEach((e) => e.classList.remove('caliyor'));
+  $('#dur').disabled = true;
+}
+
+// ---------------------------------------------------------------- tablolar
+function perdeTablosu() {
+  const tb = $('#perde-tablo tbody');
+  tb.innerHTML = V.perdeler.perdeler.map((p) => `<tr>
+    <td>${p.perde}</td><td>${p.adAcikTelLaIken}</td><td>${p.komaAciktan}</td>
+    <td>${p.olculenKomaOrtalama ?? '—'}</td>
+    <td class="${p.fark ? 'f' : ''}">${p.mirasisazKoma}</td><td>${p.sentAciktan}</td></tr>`).join('');
+}
+function cizelge() {
+  const tab = $('#cizelge');
+  const en = Math.max(...TEL_SIRA.map((t) => V.tel[t].perdeler.length));
+  let h = '<thead><tr><th>Tel</th>';
+  for (let i = 0; i < en; i++) h += `<th>${i === 0 ? 'boş' : i}</th>`;
+  h += '</tr></thead><tbody>';
+  for (const id of TEL_SIRA) {
+    const t = V.tel[id];
+    h += `<tr><td>${KISA_AD[id]} (${t.acikNota})</td>`;
+    for (let i = 0; i < en; i++) {
+      const p = t.perdeler[i];
+      h += p ? `<td class="oynat ${konumRolu(p) ? 'mk' : ''}" data-tel="${id}" data-perde="${p.perde}" title="${p.hzOlculen} Hz">${p.nota}</td>` : '<td></td>';
+    }
+    h += '</tr>';
+  }
+  tab.innerHTML = h + '</tbody>';
+  tab.querySelectorAll('td.oynat').forEach((td) => td.addEventListener('click', () => {
+    const tel = td.dataset.tel, perde = +td.dataset.perde;
+    konumCal(tel, perde);
+    bilgiYaz(tel, V.tel[tel].perdeler.find((p) => p.perde === perde));
+  }));
+}
+function pesDugmeleri() {
+  const kap = $('#pes');
+  const ik = V.kurallar.kurallar.find((k) => k.id === 'A').ikameler;
+  kap.innerHTML = '';
+  for (const x of ik) {
+    const b = document.createElement('button');
+    b.className = 'ikincil';
+    b.innerHTML = `pes ${x.yaziliNota} → alt tel ${x.hedef.perde === 0 ? 'boş' : x.hedef.perde}`;
+    b.addEventListener('click', () => konumCal('alt', x.hedef.perde));
+    kap.appendChild(b);
+  }
+}
+
+// ---------------------------------------------------------------- kurulum
+function yenile() { rolleriKur(); sapCiz(); seyirYaz(); cizelge(); }
+
+async function basla() {
+  try { await veriYukle(); }
+  catch (e) {
+    $('#bilgi').innerHTML = `<span class="hata">Veri yüklenemedi (${e.message}). Sayfayı bir web sunucusundan açın; dosyadan (file://) açılınca tarayıcı veri okumayı engeller.</span>`;
+    return;
+  }
+  const sec = $('#makam');
+  sec.innerHTML = '<option value="">— makam seçin —</option>' + V.makamlar.makamlar
+    .map((m) => `<option value="${m.id}" ${m.taslak ? 'disabled' : ''}>${m.ad}${m.taslak ? ' (taslak)' : ''}</option>`).join('');
+  sec.addEventListener('change', () => { seyirBitir(); makam = V.makamlar.makamlar.find((m) => m.id === sec.value) || null; yenile(); });
+  $('#kurallar').addEventListener('change', yenile);
+  $('#miras').addEventListener('change', sapCiz);
+  document.querySelectorAll('#kit button').forEach((b) => b.addEventListener('click', () => {
+    kit = b.dataset.kit;
+    document.querySelectorAll('#kit button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+  }));
+  $('#cal').addEventListener('click', () => { if (!makam) { $('#bilgi').textContent = 'Önce bir makam seçin.'; return; } seyirBitir(); seyirCal(); });
+  $('#dur').addEventListener('click', seyirBitir);
+  perdeTablosu();
+  pesDugmeleri();
+  yenile();
+}
+basla();
+</script>
+</body>
+</html>
