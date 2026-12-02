@@ -267,7 +267,7 @@ const el = (ad, ozn = {}, ust) => {
 };
 const ES = 120, BOY = 1600;                          // eşik x, sanal tel boyu
 const perdeX = (komaAciktan) => ES + BOY * (1 - 2 ** (-komaAciktan / OKTAV));
-let telTers = false;                                 // false: bam (üst tel) yukarıda
+let telTers = true;                                  // true: en alt tel (Re) yukarıda, bam (La) aşağıda — varsayılan
 const telY = () => (telTers ? { ust: 180, orta: 125, alt: 70 } : { ust: 70, orta: 125, alt: 180 });
 
 function sapCiz() {
@@ -451,6 +451,7 @@ async function basla() {
     $('#cevir').setAttribute('aria-pressed', telTers);
     sapCiz();
   });
+  $('#cevir').setAttribute('aria-pressed', telTers);
   perdeTablosu();
   pesDugmeleri();
   yenile();
